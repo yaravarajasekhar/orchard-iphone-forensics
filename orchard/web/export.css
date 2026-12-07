@@ -1,0 +1,63 @@
+/* Export centre (export.js). Uses the app's palette from app.css. */
+.xc-cols { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+.xc-col { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.xc-col > .panel + .panel { margin-top: 0; }
+.xc h2 { font-size: 16px; margin: 0 0 12px; }
+.xc-mode { margin-bottom: 12px; }
+.xc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 6px; }
+.xc-opt, .xc-chat { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid var(--line-soft); border-radius: 8px; background: var(--bg); cursor: pointer; min-width: 0; }
+.xc-opt:hover, .xc-chat:hover { border-color: var(--line); }
+.xc-opt .xc-l, .xc-chat .xc-l { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.xc-n { color: var(--muted); font-size: 12.5px; font-variant-numeric: tabular-nums; }
+.xc-zero .xc-l, .xc-zero .xc-n { color: var(--faint); }
+.xc input[type=checkbox] { width: 17px; height: 17px; accent-color: var(--amber); flex: none; margin: 0; cursor: pointer; }
+.xc input[type=checkbox]:disabled { cursor: default; }
+.xc-field { display: grid; grid-template-columns: 92px minmax(0, 1fr); align-items: center; gap: 10px; margin: 10px 0 4px; }
+.xc-k { color: var(--muted); font-size: 13px; }
+.xc-dates .input { max-width: 170px; }
+.xc-hint { font-size: 12.5px; margin: 2px 0 6px 102px; }
+.xc-tags { margin: 6px 0 4px 102px; align-items: center; }
+.xc-tags .xc-hint { margin: 0 0 0 4px; }
+.xc-inline { gap: 8px; cursor: pointer; font-size: 13.5px; }
+.xc-chatbox { margin: 8px 0 0 102px; }
+.xc-chatbox .row { margin-bottom: 6px; }
+.xc-chatbox .row .input { max-width: 280px; }
+.xc-chats { max-height: 300px; overflow: auto; display: flex; flex-direction: column; gap: 4px; padding-right: 4px; }
+.xc-chat .app-pill { flex: none; }
+.xc-fmts { display: flex; flex-direction: column; gap: 6px; }
+.xc-fmt { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 10px; padding: 9px 12px; border: 1px solid var(--line-soft); border-radius: 10px; background: var(--bg); cursor: pointer; }
+.xc-fmt input { margin-top: 2px !important; }
+.xc-fmt .xc-l { display: block; font-weight: 600; font-size: 13.5px; }
+.xc-fmt .xc-d { display: block; color: var(--muted); font-size: 12.5px; }
+.xc-fmt .xc-why { display: block; color: var(--amber); font-size: 12px; }
+.xc-fmt .xc-why:empty { display: none; }
+.xc-fmt.xc-off { opacity: .55; cursor: default; }
+.xc-pkg { border-color: rgba(240, 180, 60, .35); }
+.xc-optrow { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 14px 0 10px; }
+.xc-go { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line-soft); flex-wrap: wrap; }
+.xc-sum { margin: 0; color: var(--muted); font-size: 13px; flex: 1; min-width: 200px; }
+.xc-run { max-width: 900px; }
+.xc-run .bar { margin: 4px 0 10px; }
+.xc-actions { flex-wrap: wrap; margin-top: 12px; gap: 8px; }
+.xc-past { margin-top: 16px; }
+.xc-pasthead { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.xc-folder { font-size: 12px; overflow-wrap: anywhere; }
+.xc-tablewrap { overflow-x: auto; }
+.xc-table td { vertical-align: middle; }
+.xc-when { white-space: nowrap; font-size: 13px; }
+.xc-name { min-width: 220px; max-width: 420px; overflow-wrap: anywhere; }
+.xc-name .mono { font-size: 12px; }
+.xc-acts .row { gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+.xc-files td { background: var(--bg); }
+.xc-flist { max-height: 360px; overflow: auto; }
+.xc-flist .table th { background: var(--bg); }
+.xc-flist td.mono { overflow-wrap: anywhere; }
+.xc-vres:empty { display: none; }
+@media (max-width: 1240px) {
+  .xc-cols { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 900px) {
+  .xc-optrow { grid-template-columns: 1fr; }
+  .xc-field { grid-template-columns: 1fr; gap: 4px; }
+  .xc-hint, .xc-tags, .xc-chatbox { margin-left: 0; }
+}

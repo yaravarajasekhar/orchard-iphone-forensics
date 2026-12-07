@@ -1,0 +1,35 @@
+name: Bug report
+description: Something in Orchard is wrong or broken
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Please never attach real case data, phone numbers or screenshots of evidence. Use the demo (`python -m orchard --demo`) to show the problem if you can."
+  - type: input
+    id: version
+    attributes:
+      label: Orchard version
+      description: "`python -m orchard --version`"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Computer, Python and iOS version
+      placeholder: "Windows 11, Python 3.12, iPhone 15 on iOS 18.1"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open ...  2. Click ...  3. See ..."
+  - type: textarea
+    id: why
+    attributes:
+      label: Output of `python -m orchard why` (if a case failed)
+      render: text

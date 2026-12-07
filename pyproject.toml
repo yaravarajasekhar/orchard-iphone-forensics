@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orchard-forensics"
+version = "0.7.0"
+description = "iPhone forensic acquisition and analysis: iOS backups, WhatsApp, iMessage and app artifacts, with hashing, audit log and reports."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["cryptography>=41"]
+keywords = ["forensics", "dfir", "ios", "iphone", "itunes-backup", "whatsapp", "imessage", "mobile-forensics", "ios-forensics"]
+
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: MacOS",
+  "Operating System :: POSIX :: Linux",
+  "Topic :: Security",
+  "Intended Audience :: Information Technology",
+]
+
+[project.urls]
+Homepage = "https://github.com/yaravarajasekhar/orchard-iphone-forensics"
+Issues = "https://github.com/yaravarajasekhar/orchard-iphone-forensics/issues"
+
+[project.optional-dependencies]
+device = ["pymobiledevice3>=4"]
+
+[project.scripts]
+orchard = "orchard.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["orchard*"]
+
+[tool.setuptools.package-data]
+orchard = ["web/*"]

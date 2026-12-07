@@ -1,0 +1,15 @@
+name: Feature request
+description: An artifact, app or workflow Orchard should support
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you need to do on a case?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Where is the data, and is its format published?
+      description: Database/plist path, iOS version, and any public research (iLEAPP module, blog, paper).
